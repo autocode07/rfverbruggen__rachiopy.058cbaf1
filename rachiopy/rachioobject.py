@@ -82,7 +82,8 @@ class RachioObject:
             object if it contains JSON).
         :rtype: tuple
         """
-        return self._request(path, "POST", body)
+        """TODO: Implement this function"""
+        pass
 
     def delete_request(self, path: str, body=None):
         """Make a DELETE request to the API.

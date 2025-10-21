@@ -63,8 +63,8 @@ class Schedulerule(RachioObject):
             being a string that contains the response entity body.
         :rtype: tuple
         """
-        payload = {"id": sched_rule_id, "adjustment": adjustment}
-        return self.put_request("schedulerule/seasonal_adjustment", payload)
+        """TODO: Implement this function"""
+        pass
 
     def get(self, sched_rule_id: str):
         """Retrieve the information for a scheduleRule entity.

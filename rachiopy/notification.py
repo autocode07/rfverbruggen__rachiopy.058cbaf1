@@ -19,7 +19,8 @@ class Notification(RachioObject):
             being a string that contains the response entity body.
         :rtype: tuple
         """
-        return self.get_request("notification/webhook_event_type")
+        """TODO: Implement this function"""
+        pass
 
     def get_device_webhook(self, dev_id: str):
         """Retrieve all webhooks for a device.
@@ -35,8 +36,8 @@ class Notification(RachioObject):
             being a string that contains the response entity body.
         :rtype: tuple
         """
-        path = f"notification/{dev_id}/webhook"
-        return self.get_request(path)
+        """TODO: Implement this function"""
+        pass
 
     def add(self, dev_id: str, external_id: str, url: str, event_types):
         """Add a webhook to a device.

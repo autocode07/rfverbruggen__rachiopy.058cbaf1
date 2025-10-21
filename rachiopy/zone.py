@@ -26,9 +26,8 @@ class Zone(RachioObject):
             object if it contains JSON).
         :rtype: tuple
         """
-        assert 0 <= duration <= 10800, "duration must be in range 0-10800"
-        payload = {"id": zone_id, "duration": duration}
-        return self.put_request("zone/start", payload)
+        """TODO: Implement this function"""
+        pass
 
     def start_multiple(self, zones):
         """Start multiple zones.
@@ -120,8 +119,8 @@ class ZoneSchedule:
 
     def __init__(self, zone_api: Zone):
         """Zoneschedule class initializer."""
-        self._api = zone_api
-        self._zones = []
+        """TODO: Implement this function"""
+        pass
 
     def enqueue(self, zone_id: str, duration: int):
         """Add a zone and duration to the schedule.
@@ -132,20 +131,20 @@ class ZoneSchedule:
         :param duration: Duration in seconds (Range is 0 - 10800 (3 Hours) )
         :type duration: int
         """
-        self._zones.append((zone_id, duration))
+        """TODO: Implement this function"""
+        pass
 
     def start(self):
         """Start the schedule."""
-        zones = [
-            {"id": data[0], "duration": data[1], "sortOrder": count}
-            for (count, data) in enumerate(self._zones, 1)
-        ]
-        self._api.start_multiple(zones)
+        """TODO: Implement this function"""
+        pass
 
     def __enter__(self):
         """Allow a schedule to be created in a with block."""
-        return self
+        """TODO: Implement this function"""
+        pass
 
     def __exit__(self, exc_type, exc_val, exc_tb):
         """Allow the schedule to be executed by leaving with block."""
-        self.start()
+        """TODO: Implement this function"""
+        pass

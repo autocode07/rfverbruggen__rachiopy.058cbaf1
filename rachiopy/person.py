@@ -18,7 +18,8 @@ class Person(RachioObject):
             object if it contains JSON).
         :rtype: tuple
         """
-        return self.get_request("person/info")
+        """TODO: Implement this function"""
+        pass
 
     def get(self, user_id: str):
         """Retrieve the information for a person entity.
@@ -35,5 +36,5 @@ class Person(RachioObject):
             object if it contains JSON).
         :rtype: tuple
         """
-        path = f"person/{user_id}"
-        return self.get_request(path)
+        """TODO: Implement this function"""
+        pass

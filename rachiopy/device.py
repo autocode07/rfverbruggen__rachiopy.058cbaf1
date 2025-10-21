@@ -39,8 +39,8 @@ class Device(RachioObject):
             object if it contains JSON).
         :rtype: tuple
         """
-        path = f"device/{dev_id}/current_schedule"
-        return self.get_request(path)
+        """TODO: Implement this function"""
+        pass
 
     def event(self, dev_id: str, starttime: int, endtime: int):
         """Retrieve events for a device entity.
@@ -66,7 +66,7 @@ class Device(RachioObject):
         path = f"device/{dev_id}/event?startTime={starttime}&endTime={endtime}"
         return self.get_request(path)
 
-    def forecast(self, dev_id: str, units="US"):
+    def forecast(self, dev_id: str, units='US'):
         """Retrieve current and predicted forecast.
 
         For more info of the content in the response see:
@@ -84,9 +84,8 @@ class Device(RachioObject):
             object if it contains JSON).
         :rtype: tuple
         """
-        assert units in ["US", "METRIC"], "units must be either US or METRIC"
-        path = f"device/{dev_id}/forecast?units={units}"
-        return self.get_request(path)
+        """TODO: Implement this function"""
+        pass
 
     def stop_water(self, dev_id: str):
         """Stop all watering on device.
@@ -125,7 +124,6 @@ class Device(RachioObject):
         :rtype: tuple
         """
         assert 0 <= duration <= 604800, "duration must be between 0 and 604800"
-        payload = {"id": dev_id, "duration": duration}
         return self.put_request("device/rain_delay", payload)
 
     def turn_on(self, dev_id: str):
