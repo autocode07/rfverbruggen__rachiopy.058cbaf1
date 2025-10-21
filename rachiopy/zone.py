@@ -26,7 +26,6 @@ class Zone(RachioObject):
             object if it contains JSON).
         :rtype: tuple
         """
-        assert 0 <= duration <= 10800, "duration must be in range 0-10800"
         payload = {"id": zone_id, "duration": duration}
         return self.put_request("zone/start", payload)
 
