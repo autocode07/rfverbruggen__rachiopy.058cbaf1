@@ -35,7 +35,7 @@ class Notification(RachioObject):
             being a string that contains the response entity body.
         :rtype: tuple
         """
-        path = f"notification/{dev_id}/webhook"
+        path = f"notification/device/{dev_id}/webhook"
         return self.get_request(path)
 
     def add(self, dev_id: str, external_id: str, url: str, event_types):
