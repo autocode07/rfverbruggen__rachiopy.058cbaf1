@@ -51,7 +51,6 @@ class Zone(RachioObject):
     def schedule(self):
         """Create an empty zone schedule."""
         return ZoneSchedule(self)
-
     def set_moisture_percent(self, zone_id: str, percent: Decimal):
         """Set zone moisture percent.
 
@@ -71,7 +70,7 @@ class Zone(RachioObject):
         :rtype: tuple
         """
         assert 0 <= percent <= 1, "percent must be in range 0.0-1.0"
-        payload = {"id": zone_id, "percent": percent}
+        return self.put_request("zone/setMoisturePercent", payload)
         return self.put_request("zone/setMoisturePercent", payload)
 
     def set_moisture_level(self, zone_id: str, level: Decimal):
