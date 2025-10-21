@@ -66,7 +66,7 @@ class Device(RachioObject):
         path = f"device/{dev_id}/event?startTime={starttime}&endTime={endtime}"
         return self.get_request(path)
 
-    def forecast(self, dev_id: str, units="US"):
+    def forecast(self, dev_id: str, units='US'):
         """Retrieve current and predicted forecast.
 
         For more info of the content in the response see:
@@ -84,7 +84,6 @@ class Device(RachioObject):
             object if it contains JSON).
         :rtype: tuple
         """
-        assert units in ["US", "METRIC"], "units must be either US or METRIC"
         path = f"device/{dev_id}/forecast?units={units}"
         return self.get_request(path)
 
