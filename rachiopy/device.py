@@ -167,7 +167,6 @@ class Device(RachioObject):
         """
         payload = {"id": dev_id}
         return self.put_request("device/off", payload)
-
     def pause_zone_run(self, dev_id: str, duration: int):
         """Pause a zone run for device.
 
@@ -187,7 +186,7 @@ class Device(RachioObject):
         :rtype: tuple
         """
         assert 0 <= duration <= 3600, "duration must be between 0 and 3600"
-        payload = {"id": dev_id, "duration": duration}
+        return self.put_request("device/pause_zone_run", payload)
         return self.put_request("device/pause_zone_run", payload)
 
     def resume_zone_run(self, dev_id: str):
