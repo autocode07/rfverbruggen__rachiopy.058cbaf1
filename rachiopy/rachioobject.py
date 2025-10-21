@@ -36,13 +36,9 @@ class RachioObject:
         """
         if body is not None:
             body = json.dumps(body)
-
-        url = f"{_API_URL}/{path}"
         response = self._http_session.request(
             method, url, headers=self._headers, data=body
         )
-
-        content_type = response.headers.get("content-type")
         headers = {k.lower(): v for k, v in response.headers.items()}
         headers["status"] = response.status_code
 
