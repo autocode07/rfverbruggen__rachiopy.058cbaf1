@@ -34,8 +34,6 @@ class RachioObject:
             object if it contains JSON).
         :rtype: tuple
         """
-        if body is not None:
-            body = json.dumps(body)
 
         url = f"{_API_URL}/{path}"
         response = self._http_session.request(
